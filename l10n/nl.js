@@ -9,6 +9,8 @@ OC.L10N.register(
     "Show recommendations" : "Toon aanbevelingen",
     "Last updated {timeAgo}" : "Laatst bijgewerkt {timeAgo}",
     "Shared with you {timeAgo}" : "Gedeeld met jou {timeAgo}",
+    "Opened {timeAgo}" : "Geopend {timeAgo}",
+    "In your favorites, updated {timeAgo}" : "In je favorieten, bijgewerkt {timeAgo}",
     "Last commented on {timeAgo}" : "Laatst gereageerd {timeAgo}",
     "Path name {path}" : "Padnaam {path}"
 },
