@@ -8,6 +8,7 @@
 		<ul
 			v-if="recommendedFiles.length > 0"
 			id="recommendations"
+			ref="list"
 			class="group">
 			<li
 				v-for="file in recommendedFiles"
@@ -29,10 +30,16 @@
 
 <script setup>
 import { storeToRefs } from 'pinia'
+import { useTemplateRef, watch } from 'vue'
 import RecommendedFile from './RecommendedFile.vue'
+import { useClippedItems } from '../composables/useClippedItems.js'
 import { useRecommendationsStore } from '../store/store.js'
 
 const { enabled, loading, recommendedFiles } = storeToRefs(useRecommendationsStore())
+
+// The list only shows the rows that fit, the others must not be reachable by keyboard
+const { update } = useClippedItems(useTemplateRef('list'))
+watch(recommendedFiles, update, { flush: 'post' })
 </script>
 
 <style scoped>
