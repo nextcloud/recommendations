@@ -10,7 +10,7 @@ SPDX-FileCopyrightText: ts-md5 developers
 
 This file is generated from multiple sources. Included packages:
 - @nextcloud/vue
-	- version: 9.14.1
+	- version: 9.15.0
 	- license: AGPL-3.0-or-later
 - @vueuse/components
 	- version: 15.0.0
