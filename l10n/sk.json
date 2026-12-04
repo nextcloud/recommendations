@@ -6,8 +6,10 @@
     "No recommendations yet" : "Zatiaľ žiadne odporúčania",
     "Show recommendations" : "Zobraziť odporúčania",
     "Last updated {timeAgo}" : "Posledná aktualizácia {timeAgo}",
+    "Uploaded {timeAgo}" : "Nahraté {timeAgo}",
     "Shared with you {timeAgo}" : "Zdieľané s vami {timeAgo}",
     "Opened {timeAgo}" : "Otvorené {timeAgo}",
+    "Opened often, last {timeAgo}" : "Často otvárané, naposledy {timeAgo}",
     "In your favorites, updated {timeAgo}" : "Vo vašich obľúbených, aktualizované {timeAgo}",
     "Last commented on {timeAgo}" : "Naposledy komentované {timeAgo}",
     "Path name {path}" : "Názov cesty {path}"

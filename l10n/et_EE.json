@@ -6,8 +6,10 @@
     "No recommendations yet" : "Soovitusi veel ei ole",
     "Show recommendations" : "Näita soovitusi",
     "Last updated {timeAgo}" : "Viimati uuendatud {timeAgo}",
+    "Uploaded {timeAgo}" : "Laaditud üles {timeAgo}",
     "Shared with you {timeAgo}" : "Sinuga jagatud {timeAgo}",
     "Opened {timeAgo}" : "Avatud {timeAgo}",
+    "Opened often, last {timeAgo}" : "Avatud sageli, viimati {timeAgo}",
     "In your favorites, updated {timeAgo}" : "Sinu lemmikutes, uuendatud {timeAgo}",
     "Last commented on {timeAgo}" : "Viimati kommenteeritud {timeAgo}",
     "Path name {path}" : "Asukoha nimi {path}"
