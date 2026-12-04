@@ -6,7 +6,7 @@ c5b0452466461ecca25a9c7f00071192 command-openapi.yml
 82e70109fb7f75f7675daa08d4fcfb6f lint-eslint.yml
 4c8f561064a4c5401b533ff1999841c7 lint-php-cs.yml
 4cc11b792c378c4bf40c6027616a8913 lint-php.yml
-c9388deea36b4b96bbf5d1b599972299 npm-audit-fix.yml
+e8a4c36c0ff7e841e42446755de030c6 npm-audit-fix.yml
 6ad1e487c37d0659c3f7c7473d3c7ce2 openapi.yml
 96097203195936f49766fb46116c6ddf phpunit-mariadb.yml
 222cada5dde7fafc9281b1b5316d8ffe phpunit-mysql.yml
@@ -16,4 +16,4 @@ c9388deea36b4b96bbf5d1b599972299 npm-audit-fix.yml
 6c0a6e9c7ea7e567d30669f96b387e17 pr-feedback.yml
 af5c2be42514e4f1fe82ea6f651ed0bb psalm-matrix.yml
 221cebeb13a95c8091aa717a63990be8 reuse.yml
-9cd7a228b701fc50652806ab1e62c68c sync-workflow-templates.yml
+b80caa55ba1b5c2e290781536246b098 sync-workflow-templates.yml
