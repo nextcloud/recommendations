@@ -8,8 +8,10 @@ OC.L10N.register(
     "No recommendations yet" : "Bislang keine Empfehlungen",
     "Show recommendations" : "Empfehlungen anzeigen",
     "Last updated {timeAgo}" : "Zuletzt aktualisiert {timeAgo}",
+    "Uploaded {timeAgo}" : "Hochgeladen {timeAgo}",
     "Shared with you {timeAgo}" : "Mit Ihnen geteilt {timeAgo}",
     "Opened {timeAgo}" : "Geöffnet {timeAgo}",
+    "Opened often, last {timeAgo}" : "Häufig geöffnet, zuletzt {timeAgo}",
     "In your favorites, updated {timeAgo}" : "In Ihren Favoriten, aktualisiert {timeAgo}",
     "Last commented on {timeAgo}" : "Zuletzt kommentiert am {timeAgo}",
     "Path name {path}" : "Pfadname {path}"
