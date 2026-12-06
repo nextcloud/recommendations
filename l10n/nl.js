@@ -4,7 +4,7 @@ OC.L10N.register(
     "Recommended files" : "Aanbevolen bestanden",
     "Recommendations" : "Aanbevelingen",
     "Shows recommended files" : "Aanbevolen bestanden tonen",
-    "Shows recommended files for quick access of files and folders with recent activity" : "Laat de aangeraden bestanden zien voor snelle toegang tot bestanden en mappen",
+    "Shows recommended files for quick access of files and folders with recent activity" : "Toont aanbevolen bestanden voor snelle toegang tot bestanden en mappen met recente activiteit",
     "No recommendations yet" : "Nog geen aanbevelingen",
     "Show recommendations" : "Aanbevelingen weergeven",
     "Last updated {timeAgo}" : "Laatst bijgewerkt {timeAgo}",
