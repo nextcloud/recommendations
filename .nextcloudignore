@@ -23,6 +23,7 @@
 /psalm-baseline.xml
 /psalm.xml
 /README.md
+/REUSE.toml
 /src
 /stylelint.config.js
 /tests
