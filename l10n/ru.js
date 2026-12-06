@@ -8,8 +8,10 @@ OC.L10N.register(
     "No recommendations yet" : "Пока нет рекомендаций",
     "Show recommendations" : "Показывать рекомендации",
     "Last updated {timeAgo}" : "Последнее обновление: {timeAgo}",
+    "Uploaded {timeAgo}" : "Загружено {timeAgo}",
     "Shared with you {timeAgo}" : "Поделились с вами {timeAgo}",
     "Opened {timeAgo}" : "Открыто {timeAgo}",
+    "Opened often, last {timeAgo}" : "Часто открывается, последний раз {timeAgo}",
     "In your favorites, updated {timeAgo}" : "В избранном, обновлено {timeAgo}",
     "Last commented on {timeAgo}" : "Последний комментарий {timeAgo}",
     "Path name {path}" : "Путь {path}"
