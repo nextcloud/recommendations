@@ -1,0 +1,32 @@
+# SPDX-FileCopyrightText: 2026 Nextcloud GmbH and Nextcloud contributors
+# SPDX-License-Identifier: AGPL-3.0-or-later
+/.coderabbit.yaml
+/.eslintrc.js
+/.git
+/.gitattributes
+/.github
+/.gitignore
+/.l10nignore
+/.nextcloudignore
+/.php-cs-fixer.cache
+/.php-cs-fixer.dist.php
+/.tx
+/AGENTS.md
+/babel.config.js
+/build-js
+/CLAUDE.md
+/eslint.config.mjs
+/krankerl.toml
+/l10n/.gitkeep
+/node_modules
+/phpunit.xml.dist
+/psalm-baseline.xml
+/psalm.xml
+/README.md
+/src
+/stylelint.config.js
+/tests
+/vendor-bin
+/vendor/bin
+/vite.config.mjs
+/webpack.config.js
