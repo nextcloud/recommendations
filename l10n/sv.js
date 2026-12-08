@@ -8,8 +8,10 @@ OC.L10N.register(
     "No recommendations yet" : "Inga rekommendationer än",
     "Show recommendations" : "Visa rekommendationer",
     "Last updated {timeAgo}" : "Senast uppdaterad {timeAgo}",
+    "Uploaded {timeAgo}" : "Uppladdat {timeAgo}",
     "Shared with you {timeAgo}" : "Delades med dig {timeAgo}",
     "Opened {timeAgo}" : "Öppnades {timeAgo}",
+    "Opened often, last {timeAgo}" : "Öppnades ofta, senast {timeAgo}",
     "In your favorites, updated {timeAgo}" : "I dina favoriter, uppdaterad {timeAgo}",
     "Last commented on {timeAgo}" : "Kommenterades senast {timeAgo}",
     "Path name {path}" : "Sökväg {path}"
