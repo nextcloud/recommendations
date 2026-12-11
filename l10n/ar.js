@@ -8,7 +8,11 @@ OC.L10N.register(
     "No recommendations yet" : "لا يوجد توصيات بعد",
     "Show recommendations" : "عرض الملفات الموصى بها",
     "Last updated {timeAgo}" : "آخر تحديث {timeAgo}",
+    "Uploaded {timeAgo}" : "تم الرفع {timeAgo}",
     "Shared with you {timeAgo}" : "مُشَارَكٌ معك {timeAgo}",
+    "Opened {timeAgo}" : "تم الفتح {timeAgo}",
+    "Opened often, last {timeAgo}" : "يُفتح كثيرًا، آخر مرة {timeAgo}",
+    "In your favorites, updated {timeAgo}" : "في المفضلة، تم التحديث {timeAgo}",
     "Last commented on {timeAgo}" : "آخر تعليق {timeAgo}",
     "Path name {path}" : "اسم المسار {path}"
 },
