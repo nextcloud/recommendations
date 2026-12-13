@@ -1,1 +1,1 @@
-import{h as e}from"./uk-Cx_0EMI0.chunk.mjs";e();
+import{h as e}from"./DAKszgeR.chunk.mjs";e();
