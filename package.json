@@ -42,6 +42,7 @@
     "@nextcloud/eslint-config": "^8.4.2",
     "@nextcloud/stylelint-config": "^3.2.2",
     "@nextcloud/webpack-vue-config": "^7.1.0",
+    "vue-demi": "^0.14.10",
     "vue-loader": "^15.11.1"
   },
   "engines": {
