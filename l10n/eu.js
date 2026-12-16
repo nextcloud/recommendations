@@ -8,7 +8,11 @@ OC.L10N.register(
     "No recommendations yet" : "Gomendiorik ez oraindik",
     "Show recommendations" : "Erakutsi aholkuak",
     "Last updated {timeAgo}" : "Azken eguneraketa {timeAgo}",
+    "Uploaded {timeAgo}" : "Igota {timeAgo}",
     "Shared with you {timeAgo}" : "Zurekin partekatuta {timeAgo}",
+    "Opened {timeAgo}" : "Irekita {timeAgo}",
+    "Opened often, last {timeAgo}" : "Sarri irekita, azkenekoz {timeAgo}",
+    "In your favorites, updated {timeAgo}" : "Zure gogokoetan, eguneratuta {timeAgo}",
     "Last commented on {timeAgo}" : "Azken iruzkindua {timeAgo}",
     "Path name {path}" : "Bide-izena {path}"
 },
