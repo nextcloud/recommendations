@@ -9,10 +9,9 @@ declare(strict_types=1);
 
 namespace OCA\Recommendations\Service;
 
-use JsonSerializable;
 use OCP\Files\Node;
 
-interface IRecommendation extends JsonSerializable {
+interface IRecommendation {
 	public function getId(): string;
 
 	public function getTimestamp(): int;

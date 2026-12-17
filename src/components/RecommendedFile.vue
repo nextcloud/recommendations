@@ -7,8 +7,8 @@
 	<a
 		class="recommendation"
 		tabindex="0"
-		:aria-describedby="`recommendation-description-${id}`"
-		:title="path"
+		:aria-describedby="`recommendation-description-${node.fileid}`"
+		:title="node.path"
 		@click.prevent="navigate"
 		@keyup.enter.prevent="navigate">
 		<!-- Preview or mime icon -->
@@ -22,26 +22,24 @@
 					<span class="name">{{ nameWithoutExtension }}</span><!--
 				 --><span
 v-if="extension"
-						  class="extension">.{{ extension }}</span>
+						  class="extension">{{ extension }}</span>
 				</template>
 				<template v-else>
-					<span class="name">{{ name }}</span>
+					<span class="name">{{ node.basename }}</span>
 				</template>
 
 			</div>
 			<div v-if="description" class="description">
 				{{ description }}
 			</div>
-			<span :id="`recommendation-description-${id}`" class="hidden-visually">{{ t('recommendations', 'Path name {path}', {path: path}) }}</span>
+			<span :id="`recommendation-description-${node.fileid}`" class="hidden-visually">{{ t('recommendations', 'Path name {path}', { path: node.path }) }}</span>
 		</div>
 	</a>
 </template>
 
 <script setup>
-import { File, Permission } from '@nextcloud/files'
-import { getRemoteURL, getRootPath } from '@nextcloud/files/dav'
+import { FileType } from '@nextcloud/files'
 import { translate as t } from '@nextcloud/l10n'
-import { join } from '@nextcloud/paths'
 import { generateUrl } from '@nextcloud/router'
 import { canView, getViewer } from '@nextcloud/viewer'
 import { useFormatRelativeTime } from '@nextcloud/vue/composables/useFormatDateTime'
@@ -49,33 +47,13 @@ import { computed, onMounted, ref } from 'vue'
 import FolderIcon from 'vue-material-design-icons/Folder.vue'
 
 const props = defineProps({
-	id: {
-		type: String,
-		required: true,
-	},
-	extension: {
-		type: String,
-		required: true,
-	},
-	mimeType: {
-		type: String,
-		required: true,
-	},
-	name: {
-		type: String,
-		required: true,
-	},
-	directory: {
-		type: String,
+	node: {
+		type: Object,
 		required: true,
 	},
 	reason: {
 		type: String,
 		required: true,
-	},
-	hasPreview: {
-		type: Boolean,
-		default: false,
 	},
 	timestamp: {
 		type: Number,
@@ -87,32 +65,15 @@ const formattedTime = useFormatRelativeTime(computed(() => props.timestamp * 100
 	ignoreSeconds: true,
 })
 
-const previewUrl = ref(OC.MimeType.getIconUrl(props.mimeType))
+const previewUrl = ref(OC.MimeType.getIconUrl(props.node.mime))
 
-const nameWithoutExtension = computed(() => {
-	if (props.name.endsWith(props.extension)) {
-		return props.name.substring(0, props.name.length - props.extension.length - 1)
-	}
-	return props.name
-})
+const isFolder = computed(() => props.node.type === FileType.Folder)
 
-const path = computed(() => (props.directory === '/' ? '' : props.directory) + '/' + props.name)
+const extension = computed(() => isFolder.value ? null : props.node.extension)
 
-const isFolder = computed(() => props.mimeType === 'httpd/unix-directory')
-
-// The file as the viewer takes it. The recommendation says nothing of the
-// permissions, so read only: the viewer then offers no edit it cannot save
-const node = computed(() => isFolder.value
-	? null
-	: new File({
-			id: Number(props.id),
-			source: getRemoteURL() + getRootPath() + path.value,
-			root: getRootPath(),
-			mime: props.mimeType,
-			owner: null,
-			permissions: Permission.READ,
-			attributes: { hasPreview: props.hasPreview },
-		}))
+const nameWithoutExtension = computed(() => extension.value
+	? props.node.basename.slice(0, -extension.value.length)
+	: props.node.basename)
 
 const description = computed(() => {
 	if (props.reason === 'recently-edited') {
@@ -140,9 +101,9 @@ const description = computed(() => {
 })
 
 onMounted(() => {
-	if (props.hasPreview) {
+	if (props.node.attributes['has-preview'] === true) {
 		const url = generateUrl('/core/preview?fileId={fileId}&x=250&y=250', {
-			fileId: props.id,
+			fileId: props.node.fileid,
 		})
 		const img = new Image()
 		img.onload = () => {
@@ -162,15 +123,15 @@ onMounted(() => {
 function navigate() {
 	// Open it in the viewer when it shows this file, alone: its folder's other
 	// files are not what was recommended
-	if (node.value && canView(node.value)) {
-		getViewer().open([node.value], node.value)
+	if (!isFolder.value && canView(props.node)) {
+		getViewer().open([props.node], props.node)
 		return
 	}
 
 	// Navigate to the file if the file router is available
 	if (window.OCP?.Files?.Router) {
-		const dir = isFolder.value ? join(props.directory, props.name) : props.directory
-		const fileid = isFolder.value ? null : props.id
+		const dir = isFolder.value ? props.node.path : props.node.dirname
+		const fileid = isFolder.value ? null : String(props.node.fileid)
 		window.OCP.Files.Router.goToRoute(
 			// use default route
 			null,
@@ -182,7 +143,7 @@ function navigate() {
 	}
 
 	// Fallback to the old way of navigating to the file
-	window.location = generateUrl('/f/' + props.id)
+	window.location = generateUrl('/f/' + props.node.fileid)
 }
 </script>
 
