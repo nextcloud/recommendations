@@ -1,1 +1,1 @@
-import{T as e}from"./Cl4CA4ve.chunk.mjs";e();
+import{T as e}from"./BCFqN1Kg.chunk.mjs";e();
