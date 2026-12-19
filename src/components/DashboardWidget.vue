@@ -68,7 +68,6 @@ const recommendedFiles = computed(() => store.recommendedFiles.slice(0, 7))
 
 	#recommendations--empty-content {
 		text-align: center;
-		margin-top: 5vh;
 	}
 
 </style>
