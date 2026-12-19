@@ -8,7 +8,7 @@ OC.L10N.register(
     "No recommendations yet" : "Nog geen aanbevelingen",
     "Show recommendations" : "Aanbevelingen weergeven",
     "Last updated {timeAgo}" : "Laatst bijgewerkt {timeAgo}",
-    "Uploaded {timeAgo}" : "{timeAgo} geüpload",
+    "Uploaded {timeAgo}" : "Geüpload {timeAgo}",
     "Shared with you {timeAgo}" : "Gedeeld met jou {timeAgo}",
     "Opened {timeAgo}" : "Geopend {timeAgo}",
     "Opened often, last {timeAgo}" : "Vaak geopend, laatst {timeAgo}",
