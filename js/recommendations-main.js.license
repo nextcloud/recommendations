@@ -314,7 +314,7 @@ This file is generated from multiple sources. Included packages:
 	- version: 1.4.1
 	- license: ISC
 - semver
-	- version: 7.7.2
+	- version: 7.8.6
 	- license: ISC
 - space-separated-tokens
 	- version: 2.0.2
