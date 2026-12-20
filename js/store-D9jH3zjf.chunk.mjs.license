@@ -73,7 +73,7 @@ This file is generated from multiple sources. Included packages:
 	- version: 8.0.0-dev.0
 	- license: AGPL-3.0-or-later
 - semver
-	- version: 7.8.5
+	- version: 7.8.6
 	- license: ISC
 - vite
 	- version: 7.3.8
