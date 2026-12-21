@@ -6,7 +6,11 @@
     "No recommendations yet" : "هنوز پیشنهادی وجود ندارد",
     "Show recommendations" : "نمایش پیشنهادها",
     "Last updated {timeAgo}" : "آخرین به‌روزرسانی {timeAgo}",
+    "Uploaded {timeAgo}" : "آپلودشده {timeAgo}",
     "Shared with you {timeAgo}" : "اشتراک‌گذاری شده با شما {timeAgo}",
+    "Opened {timeAgo}" : "بازشده {timeAgo}",
+    "Opened often, last {timeAgo}" : "اغلب باز می‌شود، آخرین بار {timeAgo}",
+    "In your favorites, updated {timeAgo}" : "در علاقه‌مندی‌های شما، به‌روزرسانی‌شده {timeAgo}",
     "Last commented on {timeAgo}" : "آخرین نظر {timeAgo}",
     "Path name {path}" : "مسیر {path}"
 },"pluralForm" :"nplurals=2; plural=(n > 1);"
