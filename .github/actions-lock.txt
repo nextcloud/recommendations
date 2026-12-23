@@ -6,7 +6,7 @@ df9c3ffbea41138d5e80b1a68b14087d block-merge-freeze.yml
 c19a590abea036b5134419d8a045539a lint-eslint.yml
 4c8f561064a4c5401b533ff1999841c7 lint-php-cs.yml
 4cc11b792c378c4bf40c6027616a8913 lint-php.yml
-f94c5292616cf9a0ae7d8224f81cd8f0 npm-audit-fix.yml
+de2fc85a56fcd839e4889132014516ad npm-audit-fix.yml
 4ad4864a5910cf74f27d8ff000fe4f73 openapi.yml
 96097203195936f49766fb46116c6ddf phpunit-mariadb.yml
 222cada5dde7fafc9281b1b5316d8ffe phpunit-mysql.yml
