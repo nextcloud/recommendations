@@ -7,14 +7,9 @@
 	<NcDashboardWidget id="recommendations" :items="recommendedFiles">
 		<template #default="{ item }">
 			<RecommendedFile
-				:id="item.id"
 				:key="item.id"
-				:extension="item.extension"
-				:mimeType="item.mimeType"
-				:name="item.name"
-				:directory="item.directory"
+				:node="item.node"
 				:reason="item.reason"
-				:hasPreview="item.hasPreview"
 				:timestamp="item.timestamp" />
 		</template>
 		<template #empty-content>

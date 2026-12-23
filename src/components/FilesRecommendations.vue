@@ -15,13 +15,8 @@
 				:key="file.id"
 				class="recommendation-item">
 				<RecommendedFile
-					:id="file.id"
-					:extension="file.extension"
-					:mimeType="file.mimeType"
-					:name="file.name"
-					:directory="file.directory"
+					:node="file.node"
 					:reason="file.reason"
-					:hasPreview="file.hasPreview"
 					:timestamp="file.timestamp" />
 			</li>
 		</ul>

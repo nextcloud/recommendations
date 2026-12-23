@@ -36,6 +36,83 @@
                     }
                 }
             },
+            "Node": {
+                "type": "object",
+                "required": [
+                    "id",
+                    "source",
+                    "root",
+                    "owner",
+                    "mime",
+                    "mtime",
+                    "crtime",
+                    "size",
+                    "permissions",
+                    "displayname",
+                    "type",
+                    "attributes"
+                ],
+                "properties": {
+                    "id": {
+                        "type": "integer",
+                        "format": "int64"
+                    },
+                    "source": {
+                        "type": "string"
+                    },
+                    "root": {
+                        "type": "string"
+                    },
+                    "owner": {
+                        "type": "string",
+                        "nullable": true
+                    },
+                    "mime": {
+                        "type": "string"
+                    },
+                    "mtime": {
+                        "type": "integer",
+                        "format": "int64"
+                    },
+                    "crtime": {
+                        "type": "integer",
+                        "format": "int64",
+                        "nullable": true
+                    },
+                    "size": {
+                        "anyOf": [
+                            {
+                                "type": "integer",
+                                "format": "int64"
+                            },
+                            {
+                                "type": "number",
+                                "format": "double"
+                            }
+                        ]
+                    },
+                    "permissions": {
+                        "type": "integer",
+                        "format": "int64"
+                    },
+                    "displayname": {
+                        "type": "string"
+                    },
+                    "type": {
+                        "type": "string",
+                        "enum": [
+                            "file",
+                            "folder"
+                        ]
+                    },
+                    "attributes": {
+                        "type": "object",
+                        "additionalProperties": {
+                            "type": "object"
+                        }
+                    }
+                }
+            },
             "OCSMeta": {
                 "type": "object",
                 "required": [
@@ -60,103 +137,23 @@
                     }
                 }
             },
-            "RecommendedFile": {
+            "Recommendation": {
                 "type": "object",
                 "required": [
-                    "id",
                     "timestamp",
-                    "name",
-                    "directory",
-                    "extension",
-                    "mimeType",
-                    "hasPreview",
                     "reason",
-                    "etag",
-                    "mtime",
-                    "size",
-                    "permissions",
-                    "ownerId",
-                    "ownerDisplayName",
-                    "shareAttributes"
+                    "node"
                 ],
                 "properties": {
-                    "id": {
-                        "type": "string"
-                    },
                     "timestamp": {
                         "type": "integer",
                         "format": "int64"
                     },
-                    "name": {
-                        "type": "string"
-                    },
-                    "directory": {
-                        "type": "string"
-                    },
-                    "extension": {
-                        "type": "string"
-                    },
-                    "mimeType": {
-                        "type": "string"
-                    },
-                    "hasPreview": {
-                        "type": "boolean"
-                    },
                     "reason": {
                         "type": "string"
                     },
-                    "etag": {
-                        "type": "string"
-                    },
-                    "mtime": {
-                        "type": "integer",
-                        "format": "int64"
-                    },
-                    "size": {
-                        "anyOf": [
-                            {
-                                "type": "integer",
-                                "format": "int64"
-                            },
-                            {
-                                "type": "number",
-                                "format": "double"
-                            }
-                        ]
-                    },
-                    "permissions": {
-                        "type": "integer",
-                        "format": "int64"
-                    },
-                    "ownerId": {
-                        "type": "string",
-                        "nullable": true
-                    },
-                    "ownerDisplayName": {
-                        "type": "string",
-                        "nullable": true
-                    },
-                    "shareAttributes": {
-                        "type": "array",
-                        "items": {
-                            "type": "object",
-                            "required": [
-                                "scope",
-                                "key",
-                                "value"
-                            ],
-                            "properties": {
-                                "scope": {
-                                    "type": "string"
-                                },
-                                "key": {
-                                    "type": "string"
-                                },
-                                "value": {
-                                    "type": "object"
-                                }
-                            }
-                        }
+                    "node": {
+                        "$ref": "#/components/schemas/Node"
                     }
                 }
             }
@@ -224,7 +221,7 @@
                                                         "recommendations": {
                                                             "type": "array",
                                                             "items": {
-                                                                "$ref": "#/components/schemas/RecommendedFile"
+                                                                "$ref": "#/components/schemas/Recommendation"
                                                             }
                                                         }
                                                     }
@@ -327,7 +324,7 @@
                                                         "recommendations": {
                                                             "type": "array",
                                                             "items": {
-                                                                "$ref": "#/components/schemas/RecommendedFile"
+                                                                "$ref": "#/components/schemas/Recommendation"
                                                             }
                                                         }
                                                     }
