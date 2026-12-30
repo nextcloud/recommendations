@@ -8,22 +8,28 @@ declare(strict_types=1);
  */
 
 /**
- * @psalm-type RecommendationsRecommendedFile = array{
- *     id: string,
- *     timestamp: int,
- *     name: string,
- *     directory: string,
- *     extension: string,
- *     mimeType: string,
- *     hasPreview: bool,
- *     reason: string,
- *     etag: string,
+ * The data the `@nextcloud/files` library builds its nodes from,
+ * as the node serializer of the server gives it
+ *
+ * @psalm-type RecommendationsNode = array{
+ *     id: int,
+ *     source: string,
+ *     root: string,
+ *     owner: ?string,
+ *     mime: string,
  *     mtime: int,
+ *     crtime: ?int,
  *     size: int|float,
  *     permissions: int,
- *     ownerId: ?string,
- *     ownerDisplayName: ?string,
- *     shareAttributes: list<array{scope: string, key: string, value: mixed}>,
+ *     displayname: string,
+ *     type: 'file'|'folder',
+ *     attributes: array<string, mixed>,
+ * }
+ *
+ * @psalm-type RecommendationsRecommendation = array{
+ *     timestamp: int,
+ *     reason: string,
+ *     node: RecommendationsNode,
  * }
  *
  * @psalm-suppress UnusedClass
