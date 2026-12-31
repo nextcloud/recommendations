@@ -14,6 +14,6 @@ OC.L10N.register(
     "Opened often, last {timeAgo}" : "Öppnades ofta, senast {timeAgo}",
     "In your favorites, updated {timeAgo}" : "I dina favoriter, uppdaterad {timeAgo}",
     "Last commented on {timeAgo}" : "Kommenterades senast {timeAgo}",
-    "Path name {path}" : "Sökväg {path}"
+    "Path name {path}" : "Sökväg: {path}"
 },
 "nplurals=2; plural=(n != 1);");
