@@ -1,0 +1,12 @@
+SPDX-License-Identifier: Apache-2.0
+SPDX-License-Identifier: BSD-3-Clause
+SPDX-FileCopyrightText: @videojs/core developers
+SPDX-FileCopyrightText: PhonicScore
+
+This file is generated from multiple sources. Included packages:
+- @videojs/core
+	- version: 10.2.0
+	- license: Apache-2.0
+- opensheetmusicdisplay
+	- version: 2.3.1
+	- license: BSD-3-Clause
