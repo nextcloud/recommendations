@@ -1,12 +1,12 @@
 # SPDX-FileCopyrightText: 2025 Nextcloud GmbH and Nextcloud contributors
 # SPDX-License-Identifier: MIT
 df9c3ffbea41138d5e80b1a68b14087d block-merge-freeze.yml
-5e4688cb6f4def1f540fd45a7aa600f2 command-openapi.yml
+9042aa4c85ba9d1957d18faec0e7bde2 command-openapi.yml
 9dad14cb3593202357410f219a1e1e1d dependabot-approve-merge.yml
 c19a590abea036b5134419d8a045539a lint-eslint.yml
 e51c2e19a3f71eb21dbe34048aa33d86 lint-php-cs.yml
 5876e5c57a6f6df7d13e1754960f1dea lint-php.yml
-de2fc85a56fcd839e4889132014516ad npm-audit-fix.yml
+313bdbb14cc774be3e9d4ec3cf94ec7c npm-audit-fix.yml
 d390d57a1a0b1eb1ad51f90539a96e4c openapi.yml
 649f4671fc2f7388a2b4e29c0203985c phpunit-mariadb.yml
 727031c9cd135f580abeda3c78956976 phpunit-mysql.yml
